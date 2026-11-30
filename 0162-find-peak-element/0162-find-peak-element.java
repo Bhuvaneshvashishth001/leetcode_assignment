@@ -1,20 +1,17 @@
 class Solution {
     public int findPeakElement(int[] arr) {
-        int n = arr.length;
-        if(n== 1){
-            return n-1;
-        }
-        for(int i=0;i<n;i++){
-            if(i == 0 && arr[i] > arr[i+1]){
-                return i;
+        int n  = arr.length;
+        int start = 0;
+        int end = n-1;
+        while(start < end){
+            int mid = start+(end-start)/2;
+            if(arr[mid] >= arr[mid+1]){
+                end = mid;
             }
-            else if(i == n-1 && arr[i]>arr[i-1]){
-                return i;
-            }
-            else if( i>0 && i<n-1 && arr[i] > arr[i-1] && arr[i]>arr[i+1]){
-                return i;
+            else{
+                start = mid+1;
             }
         }
-        return -1;
+        return start;
     }
 }
