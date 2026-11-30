@@ -185,6 +185,7 @@
 | [0229-majority-element-ii](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0239-sliding-window-maximum) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0303-range-sum-query-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0307-range-sum-query-mutable) |
@@ -885,6 +886,7 @@
 | [0174-dungeon-game](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0221-maximal-square) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0240-search-a-2d-matrix-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0417-pacific-atlantic-water-flow) |
 | [0542-01-matrix](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0695-max-area-of-island) |
@@ -912,6 +914,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0209-minimum-size-subarray-sum) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0300-longest-increasing-subsequence) |
 | [0456-132-pattern](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0456-132-pattern) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0713-subarray-product-less-than-k) |
@@ -1141,6 +1144,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0240-search-a-2d-matrix-ii) |
 | [0307-range-sum-query-mutable](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0307-range-sum-query-mutable) |
 | [0347-top-k-frequent-elements](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Bhuvaneshvashishth001/leetcode_assignment/tree/master/0912-sort-an-array) |
